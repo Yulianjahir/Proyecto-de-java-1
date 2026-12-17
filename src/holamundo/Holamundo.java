@@ -22,9 +22,6 @@ public class Holamundo {
        a1.cedula=1111;
        a1.imprimir();
        
-       
-       m1.imprimirnombre();
-       m1.imprimir();
     }
     
 }
