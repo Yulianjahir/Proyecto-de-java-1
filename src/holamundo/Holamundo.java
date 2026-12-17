@@ -22,12 +22,6 @@ public class Holamundo {
        a1.cedula=1111;
        a1.imprimir();
        
-       estudiante a2= new estudiante();
-       a2.nombre="mario";
-       a2.apellido=" Palma";
-       a2.cedula=1111;
-       a2.imprimir();
-       
        maestro m1=new maestro();
        m1.nombre=" alicia";
        m1.telefono=" 09999999";
